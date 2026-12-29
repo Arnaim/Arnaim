@@ -53,9 +53,9 @@ I'm a Computer Science & Engineering graduate from BUBT, Bangladesh, interested 
 ## 04 / GitHub activity
 
 <p align="center">
-  <img alt="Live GitHub statistics" height="190" src="https://github-readme-stats.shion.dev/api?username=Arnaim&amp;show_icons=true&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;hide=rank&amp;include_all_commits=true&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0&amp;icon_color=6DE4E9">
+  <img alt="GitHub statistics (commits this year)" width="48%" src="https://github-readme-stats.shion.dev/api?username=Arnaim&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=false&amp;card_width=420&amp;line_height=19&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0&amp;icon_color=6DE4E9">
   &nbsp;
-  <img alt="Live most-used languages" height="190" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arnaim&amp;layout=compact&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;langs_count=6&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0">
+  <img alt="Most used languages" width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arnaim&amp;layout=compact&amp;card_width=420&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;langs_count=6&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0">
 </p>
 <p align="center">
   <a href="https://github.com/Arnaim?tab=repositories">Repositories</a> &nbsp;·&nbsp;
