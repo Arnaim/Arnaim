@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" role="img" aria-labelledby="title desc">
+<title id="title">Storyloom</title><desc id="desc">02 / ANDROID · INTERACTIVE FICTION AI-driven stories, evolving characters and worlds shaped by your choices.</desc>
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="0.9"><stop stop-color="#121624"/><stop offset=".64" stop-color="#191A2C"/><stop offset="1" stop-color="#2A2044"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#C1A6FF" stop-opacity=".22"/><stop offset="1" stop-color="#C1A6FF" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#C1A6FF" stroke-opacity=".08"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="418" height="128" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="420" height="130" fill="url(#panel)"/>
+<ellipse cx="350" cy="65" rx="112" ry="91" fill="url(#halo)"/>
+<rect x="299" width="121" height="130" fill="url(#grid)"/>
+<path d="M3 18V112" stroke="#C1A6FF" stroke-width="5" stroke-linecap="round"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<text x="17" y="24" fill="#C1A6FF" font-size="10" font-weight="650" letter-spacing=".65">02 / ANDROID · INTERACTIVE FICTION</text>
+<text x="16" y="52" fill="#F6F3FF" font-size="22" font-weight="700" letter-spacing="-.7">Storyloom</text>
+<text x="17" y="80" fill="#CED0E1" font-size="14.5">AI-driven stories, evolving characters</text>
+<text x="17" y="100" fill="#CED0E1" font-size="14.5">and worlds shaped by your choices.</text>
+</g>
+<g transform="translate(352 68) scale(.65)">
+<circle r="59" fill="#14182A" fill-opacity=".56" stroke="#C1A6FF" stroke-opacity=".24"/>
+<circle r="51" fill="none" stroke="#C1A6FF" stroke-opacity=".16" stroke-dasharray="2 5"/>
+<ellipse rx="77" ry="32" transform="rotate(-31)" fill="none" stroke="#C1A6FF" stroke-opacity=".23"/>
+<g fill="none" stroke="#C1A6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0-23C-12-34-28-34-40-27v50C-26 16-11 17 0 28 11 17 26 16 40 23v-50C28-34 12-34 0-23Z"/><path d="M0-23v51M-28-13c7-3 13-2 18 1M10-12c5-3 11-4 18-1M-28-1c7-3 13-2 18 1M10 0c5-3 11-4 18-1"/><path d="m25-43 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#C1A6FF" stroke="none"/></g>
+<circle cx="64" cy="-33" r="3.5" fill="#C1A6FF"/>
+</g>
+<g transform="translate(399 20)" stroke="#C1A6FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 5 6-6M-3-6H6V3"/></g>
+</g>
+<rect x=".75" y=".75" width="418.5" height="128.5" rx="13" fill="none" stroke="#C1A6FF" stroke-opacity=".30" stroke-width="1.5"/>
+</svg>
