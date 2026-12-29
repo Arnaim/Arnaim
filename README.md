@@ -18,80 +18,31 @@ I'm a Computer Science & Engineering graduate from BUBT, Bangladesh, interested 
 
 ## 02 / Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/Arnaim/DocuMind"><img src="./assets/projects/documind.svg" width="100%" alt="DocuMind — Local-first document search and source-grounded AI answers"></a>
+</p>
 
-**[DocuMind](https://github.com/Arnaim/DocuMind)**
+<p align="center">
+  <a href="https://github.com/Arnaim/storyloom-android"><img src="./assets/projects/storyloom.svg" width="100%" alt="Storyloom — AI storytelling, evolving characters and worlds shaped by your choices"></a>
+</p>
 
-`AI` · `Document intelligence`
+<p align="center">
+  <a href="https://github.com/Arnaim/offline_arcade"><img src="./assets/projects/offline-arcade.svg" width="100%" alt="Offline Arcade — 19 offline arcade and puzzle games with retro visuals and progression"></a>
+</p>
 
-A local-first document workspace with contextual retrieval, source-grounded answers and configurable AI providers.
+<p align="center">
+  <a href="https://github.com/Arnaim/Space-Shooter-on-web"><img src="./assets/projects/void-shooter.svg" width="100%" alt="VOID SHOOTER — Rebirth — Arcade space combat, bosses and pilot progression"></a>
+</p>
 
-[Explore repository](https://github.com/Arnaim/DocuMind)
+<p align="right"><a href="https://arnaim.github.io/Space-Shooter-on-web/">Play VOID SHOOTER in your browser &#8599;</a></p>
 
-</td>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/Arnaim/Flutter-Desktop-AI-Assistant"><img src="./assets/projects/desktop-assistant.svg" width="100%" alt="Desktop AI Assistant — Conversational AI, global hotkeys, app launching and everyday automation"></a>
+</p>
 
-**[Storyloom](https://github.com/Arnaim/storyloom-android)**
-
-`Android` · `Interactive fiction`
-
-An AI storytelling and roleplay experience with evolving characters, persistent world state and player-driven narratives.
-
-[Explore repository](https://github.com/Arnaim/storyloom-android)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Offline Arcade](https://github.com/Arnaim/offline_arcade)**
-
-`Flutter` · `Mobile games`
-
-A collection of 19 offline arcade and puzzle games, with progression, statistics and retro-inspired visuals.
-
-[Explore repository](https://github.com/Arnaim/offline_arcade)
-
-</td>
-<td valign="top">
-
-**[VOID SHOOTER — Rebirth](https://github.com/Arnaim/Space-Shooter-on-web)**
-
-`Phaser 3` · `Web game`
-
-An arcade space shooter with multiple ships, game modes, bosses and pilot progression.
-
-[Play in your browser](https://arnaim.github.io/Space-Shooter-on-web/) · [Source](https://github.com/Arnaim/Space-Shooter-on-web)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Desktop AI Assistant](https://github.com/Arnaim/Flutter-Desktop-AI-Assistant)**
-
-`Flutter` · `Gemini`
-
-A conversational desktop assistant with application launching, global hotkeys and practical automation.
-
-[Explore repository](https://github.com/Arnaim/Flutter-Desktop-AI-Assistant)
-
-</td>
-<td valign="top">
-
-**[TaleFjord](https://github.com/Arnaim/TaleFjord)**
-
-`Python` · `FastAPI` · `Whisper`
-
-Local audio and video transcription through a lightweight browser interface.
-
-[Explore repository](https://github.com/Arnaim/TaleFjord)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Arnaim/TaleFjord"><img src="./assets/projects/talefjord.svg" width="100%" alt="TaleFjord — Local audio and video transcription with FastAPI and faster-whisper"></a>
+</p>
 
 [Browse all repositories →](https://github.com/Arnaim?tab=repositories)
 
