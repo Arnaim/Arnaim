@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" role="img" aria-labelledby="title desc">
+<title id="title">Offline Arcade</title><desc id="desc">03 / FLUTTER · MOBILE GAMES 19 offline arcade and puzzle games. Retro visuals, progression and stats.</desc>
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="0.9"><stop stop-color="#121624"/><stop offset=".64" stop-color="#191A2C"/><stop offset="1" stop-color="#332537"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#FFC18B" stop-opacity=".22"/><stop offset="1" stop-color="#FFC18B" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#FFC18B" stroke-opacity=".08"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="418" height="128" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="420" height="130" fill="url(#panel)"/>
+<ellipse cx="350" cy="65" rx="112" ry="91" fill="url(#halo)"/>
+<rect x="299" width="121" height="130" fill="url(#grid)"/>
+<path d="M3 18V112" stroke="#FFC18B" stroke-width="5" stroke-linecap="round"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<text x="17" y="24" fill="#FFC18B" font-size="10" font-weight="650" letter-spacing=".65">03 / FLUTTER · MOBILE GAMES</text>
+<text x="16" y="52" fill="#F6F3FF" font-size="22" font-weight="700" letter-spacing="-.7">Offline Arcade</text>
+<text x="17" y="80" fill="#CED0E1" font-size="14.5">19 offline arcade and puzzle games.</text>
+<text x="17" y="100" fill="#CED0E1" font-size="14.5">Retro visuals, progression and stats.</text>
+</g>
+<g transform="translate(352 68) scale(.65)">
+<circle r="59" fill="#14182A" fill-opacity=".56" stroke="#FFC18B" stroke-opacity=".24"/>
+<circle r="51" fill="none" stroke="#FFC18B" stroke-opacity=".16" stroke-dasharray="2 5"/>
+<ellipse rx="77" ry="32" transform="rotate(-31)" fill="none" stroke="#FFC18B" stroke-opacity=".23"/>
+<g fill="none" stroke="#FFC18B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-29-20H29c8 0 13 7 16 17l6 19c4 13-6 19-15 12L22 16H-22l-14 12c-9 7-19 1-15-12l6-19c3-10 8-17 16-17Z"/><path d="M-24-9v18M-33 0h18" stroke-width="4"/><circle cx="24" cy="-6" r="3.5" fill="#FFC18B"/><circle cx="34" cy="4" r="3.5" fill="#FFC18B"/><path d="M-6 8H6"/></g>
+<circle cx="64" cy="-33" r="3.5" fill="#FFC18B"/>
+</g>
+<g transform="translate(399 20)" stroke="#FFC18B" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 5 6-6M-3-6H6V3"/></g>
+</g>
+<rect x=".75" y=".75" width="418.5" height="128.5" rx="13" fill="none" stroke="#FFC18B" stroke-opacity=".30" stroke-width="1.5"/>
+</svg>
