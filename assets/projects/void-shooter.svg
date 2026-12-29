@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="154" viewBox="0 0 760 154" role="img" aria-labelledby="title desc">
+<title id="title">VOID SHOOTER — Rebirth</title><desc id="desc">04 / PHASER 3 · WEB GAME Arcade space combat, boss encounters and evolving pilot progression.</desc>
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="0.9"><stop stop-color="#121624"/><stop offset=".64" stop-color="#191A2C"/><stop offset="1" stop-color="#182B45"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#78C7FF" stop-opacity=".22"/><stop offset="1" stop-color="#78C7FF" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#78C7FF" stroke-opacity=".08"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="758" height="152" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="760" height="154" fill="url(#panel)"/>
+<ellipse cx="629" cy="77" rx="164" ry="118" fill="url(#halo)"/>
+<rect x="530" width="230" height="154" fill="url(#grid)"/>
+<path d="M3 24V130" stroke="#78C7FF" stroke-width="5" stroke-linecap="round"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<text x="25" y="28" fill="#78C7FF" font-size="13" font-weight="650" letter-spacing="1">04 / PHASER 3 · WEB GAME</text>
+<text x="24" y="63" fill="#F6F3FF" font-size="29" font-weight="700" letter-spacing="-.7">VOID SHOOTER — Rebirth</text>
+<text x="25" y="96" fill="#CED0E1" font-size="19">Arcade space combat, boss encounters</text>
+<text x="25" y="120" fill="#CED0E1" font-size="19">and evolving pilot progression.</text>
+</g>
+<g transform="translate(626 76)">
+<circle r="59" fill="#14182A" fill-opacity=".56" stroke="#78C7FF" stroke-opacity=".24"/>
+<circle r="51" fill="none" stroke="#78C7FF" stroke-opacity=".16" stroke-dasharray="2 5"/>
+<ellipse rx="77" ry="32" transform="rotate(-31)" fill="none" stroke="#78C7FF" stroke-opacity=".23"/>
+<g fill="none" stroke="#78C7FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m0-37 19 39 22 18-27 2L0 12-14 22-27 24-41 20-19 2Z"/><path d="m0-22 7 20-7 7-7-7Z" fill="#78C7FF" fill-opacity=".35"/><path d="M0 20v18M-10 28v7m20-7v7M-37-27h8m-4-4v8M31-19h7m-3-3v6" stroke-linecap="round"/></g>
+<circle cx="64" cy="-33" r="3.5" fill="#78C7FF"/>
+</g>
+<g transform="translate(724 28)" stroke="#78C7FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 5 6-6M-3-6H6V3"/></g>
+</g>
+<rect x=".75" y=".75" width="758.5" height="152.5" rx="16" fill="none" stroke="#78C7FF" stroke-opacity=".30" stroke-width="1.5"/>
+</svg>
