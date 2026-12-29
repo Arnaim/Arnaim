@@ -19,32 +19,26 @@ I'm a Computer Science & Engineering graduate from BUBT, Bangladesh, interested 
 ## 02 / Selected projects
 
 <p align="center">
-  <a href="https://github.com/Arnaim/DocuMind"><img src="./assets/projects/documind.svg" width="75%" alt="DocuMind — Local-first document search and source-grounded AI answers"></a>
+  <a href="https://github.com/Arnaim/DocuMind"><img src="./assets/projects/documind-compact.svg" width="408" alt="DocuMind — Local-first document search and source-grounded AI answers"></a>
+  &nbsp;
+  <a href="https://github.com/Arnaim/storyloom-android"><img src="./assets/projects/storyloom-compact.svg" width="408" alt="Storyloom — AI storytelling, evolving characters and worlds shaped by your choices"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arnaim/storyloom-android"><img src="./assets/projects/storyloom.svg" width="75%" alt="Storyloom — AI storytelling, evolving characters and worlds shaped by your choices"></a>
+  <a href="https://github.com/Arnaim/offline_arcade"><img src="./assets/projects/offline-arcade-compact.svg" width="408" alt="Offline Arcade — 19 offline arcade and puzzle games with retro visuals and progression"></a>
+  &nbsp;
+  <a href="https://github.com/Arnaim/Space-Shooter-on-web"><img src="./assets/projects/void-shooter-compact.svg" width="408" alt="VOID SHOOTER — Rebirth — Arcade space combat, bosses and pilot progression"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arnaim/offline_arcade"><img src="./assets/projects/offline-arcade.svg" width="75%" alt="Offline Arcade — 19 offline arcade and puzzle games with retro visuals and progression"></a>
+  <a href="https://github.com/Arnaim/Flutter-Desktop-AI-Assistant"><img src="./assets/projects/desktop-assistant-compact.svg" width="408" alt="Desktop AI Assistant — Conversational AI, global hotkeys, app launching and everyday automation"></a>
+  &nbsp;
+  <a href="https://github.com/Arnaim/TaleFjord"><img src="./assets/projects/talefjord-compact.svg" width="408" alt="TaleFjord — Local audio and video transcription with FastAPI and faster-whisper"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arnaim/Space-Shooter-on-web"><img src="./assets/projects/void-shooter.svg" width="75%" alt="VOID SHOOTER — Rebirth — Arcade space combat, bosses and pilot progression"></a>
+  <a href="https://github.com/Arnaim?tab=repositories">Browse all repositories &#8594;</a> &nbsp;·&nbsp; <a href="https://arnaim.github.io/Space-Shooter-on-web/">Play VOID SHOOTER &#8599;</a>
 </p>
-
-<p align="right"><a href="https://arnaim.github.io/Space-Shooter-on-web/">Play VOID SHOOTER in your browser &#8599;</a></p>
-
-<p align="center">
-  <a href="https://github.com/Arnaim/Flutter-Desktop-AI-Assistant"><img src="./assets/projects/desktop-assistant.svg" width="75%" alt="Desktop AI Assistant — Conversational AI, global hotkeys, app launching and everyday automation"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Arnaim/TaleFjord"><img src="./assets/projects/talefjord.svg" width="75%" alt="TaleFjord — Local audio and video transcription with FastAPI and faster-whisper"></a>
-</p>
-
-[Browse all repositories →](https://github.com/Arnaim?tab=repositories)
 
 ## 03 / Technology stack
 
