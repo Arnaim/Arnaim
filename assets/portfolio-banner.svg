@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="268" viewBox="0 0 1040 268" role="img" aria-labelledby="title desc">
+  <title id="title">Naimur Rahman Arnab — Developer portfolio</title>
+  <desc id="desc">Midnight violet banner with abstract orbital geometry. AI, mobile applications and games.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101522"/><stop offset=".58" stop-color="#17162B"/><stop offset="1" stop-color="#281C45"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#B9A4FF"/><stop offset="1" stop-color="#6DE4E9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#8662ED" stop-opacity=".30"/><stop offset="1" stop-color="#8662ED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#B5A7F2" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1040" height="268" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1040" height="268" fill="url(#bg)"/>
+    <rect width="1040" height="268" fill="url(#grid)"/>
+    <ellipse cx="868" cy="127" rx="260" ry="210" fill="url(#glow)"/>
+    <g transform="translate(881 125)" fill="none">
+      <circle r="91" stroke="#B7A3FF" stroke-opacity=".14" stroke-dasharray="2 7"/>
+      <circle r="64" stroke="#B7A3FF" stroke-opacity=".24"/>
+      <circle r="38" stroke="#B7A3FF" stroke-opacity=".22"/>
+      <ellipse rx="125" ry="52" transform="rotate(-36)" stroke="#A994FA" stroke-opacity=".64" stroke-width="1.5"/>
+      <ellipse rx="117" ry="48" transform="rotate(42)" stroke="#73E1E8" stroke-opacity=".36" stroke-width="1.2"/>
+      <path d="M-22 0 0-22 22 0 0 22Z" fill="#191C35" stroke="url(#accent)" stroke-width="1.7"/>
+      <path d="m-8 0 6-6m-6 6 6 6m4-12 6 6-6 6" stroke="#C4B6FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="90" cy="-68" r="5" fill="#74E4E9" stroke="#D5FCFF"/>
+      <circle cx="-87" cy="62" r="4" fill="#BAA6FF"/>
+      <circle cx="68" cy="72" r="3" fill="#BAA6FF"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <rect x="42" y="38" width="8" height="8" rx="2" fill="#72E4E6"/>
+      <text x="61" y="46" fill="#C7B8FF" font-size="12" letter-spacing="2.3">ARNAIM / DEVELOPER PORTFOLIO</text>
+      <text x="42" y="228" fill="#A6AFC6" font-size="12" letter-spacing="1.35">BANGLADESH  /  COMPUTER SCIENCE &amp; ENGINEERING</text>
+      <text x="996" y="229" text-anchor="end" fill="#B5A5E3" font-size="10" letter-spacing="1.7">BUILD / EXPLORE</text>
+    </g>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="39" y="111" fill="#F5F4FF" font-size="48" font-weight="700" letter-spacing="-1.8">Naimur Rahman Arnab</text>
+      <text x="42" y="147" fill="#C9C5DE" font-size="21" font-weight="400">Building useful software and immersive experiences.</text>
+      <rect x="42" y="166" width="122" height="29" rx="7" fill="#BAA6FF" fill-opacity=".12" stroke="#BAA6FF" stroke-opacity=".34"/>
+      <text x="103" y="185" text-anchor="middle" fill="#D8CCFF" font-size="12" font-weight="600">AI &amp; ML</text>
+      <rect x="174" y="166" width="130" height="29" rx="7" fill="#72E4E6" fill-opacity=".08" stroke="#72E4E6" stroke-opacity=".28"/>
+      <text x="239" y="185" text-anchor="middle" fill="#A1EFF2" font-size="12" font-weight="600">Mobile apps</text>
+      <rect x="314" y="166" width="116" height="29" rx="7" fill="#BAA6FF" fill-opacity=".12" stroke="#BAA6FF" stroke-opacity=".34"/>
+      <text x="372" y="185" text-anchor="middle" fill="#D8CCFF" font-size="12" font-weight="600">Games</text>
+    </g>
+    <path d="M42 207H998" stroke="#B5A7F2" stroke-opacity=".19"/>
+    <path d="M0 266H1040" stroke="url(#accent)" stroke-width="4" opacity=".85"/>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="267" rx="19" fill="none" stroke="#A89AF2" stroke-opacity=".30"/>
+</svg>
