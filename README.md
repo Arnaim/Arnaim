@@ -42,38 +42,23 @@ I'm a Computer Science & Engineering graduate from BUBT, Bangladesh, interested 
 
 ## 03 / Technology stack
 
-**Application development**
-
-![Flutter](https://img.shields.io/badge/Flutter-272344?style=flat-square&logo=flutter&logoColor=64C8FF)
-![Dart](https://img.shields.io/badge/Dart-272344?style=flat-square&logo=dart&logoColor=64C8FF)
-![Java](https://img.shields.io/badge/Java-272344?style=flat-square&logo=openjdk&logoColor=FFFFFF)
-![Firebase](https://img.shields.io/badge/Firebase-272344?style=flat-square&logo=firebase&logoColor=FFCB65)
-
-**AI, data & backend**
-
-![Python](https://img.shields.io/badge/Python-272344?style=flat-square&logo=python&logoColor=FFD66B)
-![Pandas](https://img.shields.io/badge/Pandas-272344?style=flat-square&logo=pandas&logoColor=C7B8FF)
-![Jupyter](https://img.shields.io/badge/Jupyter-272344?style=flat-square&logo=jupyter&logoColor=FFAE75)
-![FastAPI](https://img.shields.io/badge/FastAPI-272344?style=flat-square&logo=fastapi&logoColor=6DE4E9)
-![SQLite](https://img.shields.io/badge/SQLite-272344?style=flat-square&logo=sqlite&logoColor=89D4FF)
-
-**Web, games & tooling**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-272344?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML](https://img.shields.io/badge/HTML5-272344?style=flat-square&logo=html5&logoColor=FF9279)
-![CSS](https://img.shields.io/badge/CSS-272344?style=flat-square&logo=css&logoColor=B9A4FF)
-![C++](https://img.shields.io/badge/C%2B%2B-272344?style=flat-square&logo=c%2B%2B&logoColor=88C7FF)
-![Git](https://img.shields.io/badge/Git-272344?style=flat-square&logo=git&logoColor=FF9279)
-![GitHub](https://img.shields.io/badge/GitHub-272344?style=flat-square&logo=github&logoColor=FFFFFF)
+<p align="center">
+  <img src="./assets/stack/applications.svg" width="270" alt="Application development: Flutter, Dart, Java, Firebase">
+  &nbsp;
+  <img src="./assets/stack/ai-data.svg" width="270" alt="AI, data and backend: Python, Pandas, Jupyter, FastAPI, SQLite">
+  &nbsp;
+  <img src="./assets/stack/web-games.svg" width="270" alt="Web, games and tooling: JavaScript, HTML5, CSS, C++, Git, GitHub">
+</p>
 
 ## 04 / GitHub activity
 
 <p align="center">
-  <img alt="GitHub statistics" width="48%" src="https://github-readme-stats.shion.dev/api?username=Arnaim&show_icons=true&hide_border=true&hide=rank&include_all_commits=true&bg_color=17162B&title_color=B9A4FF&text_color=DDD9F0&icon_color=6DE4E9">
-  <img alt="Most used languages" width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arnaim&layout=compact&hide_border=true&langs_count=6&bg_color=17162B&title_color=B9A4FF&text_color=DDD9F0">
+  <img alt="Live GitHub statistics" height="190" src="https://github-readme-stats.shion.dev/api?username=Arnaim&amp;show_icons=true&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;hide=rank&amp;include_all_commits=true&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0&amp;icon_color=6DE4E9">
+  &nbsp;
+  <img alt="Live most-used languages" height="190" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arnaim&amp;layout=compact&amp;hide_border=false&amp;border_color=383350&amp;border_radius=12&amp;langs_count=6&amp;bg_color=17162B&amp;title_color=B9A4FF&amp;text_color=DDD9F0">
 </p>
 <p align="center">
-  <a href="https://github.com/Arnaim?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/Arnaim?tab=repositories">Repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/Arnaim#contribution-activity">Contribution activity</a>
 </p>
 
